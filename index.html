@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Обработка фотографий — визуальное демо</title>
+  <style>
+    :root{--bg:#f4f2ee;--ink:#252924;--muted:#6d766b;--green:#41564b;--line:#d8dcd3;--paper:#fff;--before:#343a36;--after:#415b4b}
+    *{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.5 "Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}.wrap{max-width:1180px;margin:auto;padding:0 26px 35px}
+    header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:24px 0;border-bottom:1px solid var(--line);font-size:14px}.identity{display:flex;align-items:center;gap:10px;font-weight:650}.mark{width:26px;height:26px;border:1px solid var(--green);border-radius:8px;display:grid;place-items:center}.mark:after{content:"";width:11px;height:11px;border:1.6px solid var(--green);transform:rotate(45deg);border-radius:2px}.demo{border:1px solid var(--line);color:var(--muted);padding:5px 11px;border-radius:20px;white-space:nowrap;font-size:12px}
+    .intro{display:flex;justify-content:space-between;align-items:end;gap:28px;padding:32px 0 25px}.intro h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(34px,5.3vw,60px);font-weight:400;line-height:1.02;letter-spacing:-.05em;margin:0;max-width:700px}.intro p{max-width:365px;margin:0 0 2px;color:var(--muted);font-size:15px;line-height:1.65}
+    .comparison{margin:0;background:var(--paper);border:1px solid var(--line);border-radius:20px;overflow:hidden}.photo-labels{display:grid;grid-template-columns:1fr 1fr}.side-label{display:flex;align-items:center;gap:13px;padding:14px 20px;font-size:14px;color:var(--muted)}.side-label:first-child{border-right:1px solid var(--line)}.tag{display:inline-flex;align-items:center;justify-content:center;min-width:52px;color:white;background:var(--before);font-size:12px;font-weight:650;padding:4px 11px;border-radius:6px}.tag.after{background:var(--after)}.image-wrap{position:relative;background:#d6d9d4;line-height:0}.image-wrap img{display:block;width:100%;height:auto}.image-wrap:after{content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;background:#fff9;pointer-events:none}.caption{font-size:13px;color:var(--muted);padding:12px 20px;margin:0}
+    .details{margin-top:22px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.detail{border-top:1px solid var(--line);padding:16px 3px 4px}.detail h2{margin:0 0 6px;font-size:15px;font-weight:700;color:var(--green)}.detail p{margin:0;color:var(--muted);font-size:13px;max-width:320px;line-height:1.55}.foot{margin-top:24px;border-top:1px solid var(--line);padding-top:16px;font-size:12px;color:var(--muted)}
+    @media(max-width:720px){.wrap{padding:0 15px 26px}header{padding:17px 0;font-size:13px}.intro{display:block;padding:28px 0 20px}.intro p{margin-top:12px;font-size:14px}.side-label{padding:11px 9px;gap:6px;font-size:11px;line-height:1.25}.tag{padding:4px 7px;font-size:10px;min-width:auto}.comparison{border-radius:13px}.caption{padding:10px 12px;font-size:11px}.details{grid-template-columns:1fr;gap:9px;margin-top:19px}.detail{padding:12px 0 2px}.detail p{max-width:100%}.demo{font-size:10px;padding:4px 7px}.mark{width:23px;height:23px}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header><span class="identity"><span class="mark" aria-hidden="true"></span> Обработка фотографий</span><span class="demo">Черновик · для примера</span></header>
+    <section class="intro"><h1>Один кадр.<br>Два впечатления.</h1><p>Пример аккуратной ретуши, коррекции цвета и работы с фоном. Фотография сохраняет естественный характер и становится подходящей для публикации на сайте.</p></section>
+    <figure class="comparison">
+      <div class="photo-labels"><div class="side-label"><span class="tag">До</span><span>Исходный образ</span></div><div class="side-label"><span class="tag after">После</span><span>Вариант обработки</span></div></div>
+      <div class="image-wrap"><a href="comparison.png" target="_blank" rel="noopener" aria-label="Открыть сравнение в полном размере"><img src="comparison.png" alt="Два варианта вымышленного портрета: исходный образ слева, предполагаемый результат ретуши и замены фона справа"></a></div>
+      <figcaption class="caption">Вымышленный портрет, созданный для визуальной демонстрации. Нажмите на фото, чтобы открыть его в полном размере.</figcaption>
+    </figure>
+    <section class="details" aria-label="Что показывает демонстрация">
+      <div class="detail"><h2>Ретушь</h2><p>Мягкая коррекция кожи с сохранением естественных черт и текстуры.</p></div>
+      <div class="detail"><h2>Цветокоррекция</h2><p>Более чистые оттенки, сбалансированный свет и единый тон кадра.</p></div>
+      <div class="detail"><h2>Фон и детали</h2><p>Устранение отвлекающих элементов и спокойный фон для акцента на человеке.</p></div>
+    </section>
+    <footer class="foot">Черновик под Вашу задачу, для примера. На фотографиях заказчика способ и степень обработки согласуются индивидуально.</footer>
+  </main>
+</body>
+</html>
